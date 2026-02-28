@@ -1,0 +1,43 @@
+body{
+    background-color: bisque;
+    font-family: sans-serif;
+}
+
+div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 200px;
+}
+
+div h1{
+    font-size: 40px;
+    line-height: 30px;
+}
+div p{
+    font-size: 40px;
+    font-weight: bolder;
+}
+
+.form{
+      display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.form input {
+    padding:20px 50px;
+    border-radius: 16px;
+}
+
+.form button {
+      padding:10px 50px;
+    border-radius: 16px;
+}
+.form button:hover{
+    background-color: darkorchid;
+    color: white;
+}
